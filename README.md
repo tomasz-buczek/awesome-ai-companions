@@ -46,6 +46,7 @@ Apps designed around long-running emotional/social interaction with a persistent
 | [DoaCam](https://doacam.com) | 16 built-in personalities, real-time voice conversation, persistent cross-session memory, activity modes (language lessons, tarot, text-adventure roleplay, riddles), live video call | Free | Web |
 | [Izzy & friends](https://apps.apple.com/us/app/izzy-friends/id6753328759) | Emotional journaling companion, multiple AI friends, voice notes, media recommendations, local event discovery, real-world nudges | $0.99 one-time | iOS |
 | [Ouba](https://ouba.art) | Interactive AI romance where you are the protagonist; the AI writes each turn, branching choices, persistent memory of your relationship and past decisions | Freemium | Web |
+| [Ymi](https://ymi.app) | DM-inbox AI character chat with proactive messaging, timed live status cards, photo recognition, voice messages (ZH/JA/KO/EN), real-time voice calls with bilingual subtitles (no server call recording), per-entry editable/deletable memory, 3-step character creation synced with a collaborative Community Wiki, 13 languages, zero first-party model training | Freemium (free to start / optional packs & membership) | Android |
 
 ## Character & Roleplay Platforms
 
