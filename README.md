@@ -36,6 +36,7 @@ Apps designed around long-running emotional/social interaction with a persistent
 | [EVA AI](https://eva.ai) | Dating simulation, multiple characters, personality adaptation | Freemium | iOS, Android |
 | [Anima](https://animaapp.ai) | Roleplay, relationship building, personality growth over time | Freemium | iOS, Android |
 | [Romantic AI](https://romanticai.com) | Romantic companion focus, emotional support, daily check-ins | Freemium | iOS, Android |
+| [Romantical](https://romantical.ai) | Companions who text first after you go quiet and remember you, selfies and voice notes, 100+ uncensored chat models, adult mode off until you switch it on (18+) | Free (3 messages, no sign-up) / $12.99-$29.99/mo or pay-as-you-go | Web |
 | [Pi (Inflection)](https://pi.ai) | Calmer conversational tone, empathetic listening, no romantic features | Free | iOS, Android, Web |
 | [PopVid](https://popvid.ai) | AI image/video generation, interactive branching video stories with AI voiceover, community-created scenarios, separate roleplay chat mode | Free | Web |
 | [PiPar](https://piparapp.com) | Productivity + companion hybrid, 6 AI personas (5 task-specific + 1 custom), proactive calls, task reminders, check-in calls, multilingual chat/voice, multi-model (Claude/Gemini/OpenAI/DeepSeek), image/audio/document analysis | Freemium | Android, Web |
