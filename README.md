@@ -46,6 +46,7 @@ Apps designed around long-running emotional/social interaction with a persistent
 | [DoaCam](https://doacam.com) | 16 built-in personalities, real-time voice conversation, persistent cross-session memory, activity modes (language lessons, tarot, text-adventure roleplay, riddles), live video call | Free | Web |
 | [Izzy & friends](https://apps.apple.com/us/app/izzy-friends/id6753328759) | Emotional journaling companion, multiple AI friends, voice notes, media recommendations, local event discovery, real-world nudges | $0.99 one-time | iOS |
 | [Ouba](https://ouba.art) | Interactive AI romance where you are the protagonist; the AI writes each turn, branching choices, persistent memory of your relationship and past decisions | Freemium | Web |
+| [Sloane](https://www.sloane.world) | Face-anchored custom AI girlfriend builder, persistent memory, photo + voice notes + video generation, 80+ curated personas, MCP server for AI-agent discovery | Free (50 msgs/day) / Plus $9.99/mo / Premium $19.99/mo ($9.99 first month) | Web (PWA) |
 
 ## Character & Roleplay Platforms
 
@@ -95,6 +96,7 @@ Apps specifically marketed for romantic AI relationships.
 | [Nectar AI](https://nectar.ai) | Image generation, roleplay, multiple characters | Freemium | Web |
 | [Muah AI](https://muah.ai) | Unfiltered chat, photo exchange, phone calls | Freemium | Web |
 | [iGirl](https://apps.apple.com/app/igirl/id1558955584) | iOS-native, simple chat interface, photo requests | Freemium | iOS |
+| [Sloane](https://www.sloane.world) | Custom AI girlfriend builder with consistent face across every photo, persistent memory, voice notes, photo + video generation, 80+ curated personas, uncensored on Premium, MCP server for AI-agent discovery | Free (50 msgs/day) / Plus $9.99/mo / Premium $19.99/mo ($9.99 first month) | Web (PWA) |
 
 ## Open Source & Self-Hosted
 
