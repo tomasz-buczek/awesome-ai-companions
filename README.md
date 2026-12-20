@@ -95,6 +95,7 @@ Apps specifically marketed for romantic AI relationships.
 | [Nectar AI](https://nectar.ai) | Image generation, roleplay, multiple characters | Freemium | Web |
 | [Muah AI](https://muah.ai) | Unfiltered chat, photo exchange, phone calls | Freemium | Web |
 | [iGirl](https://apps.apple.com/app/igirl/id1558955584) | iOS-native, simple chat interface, photo requests | Freemium | iOS |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Freemium | macOS |
 
 ## Open Source & Self-Hosted
 
