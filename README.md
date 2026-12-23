@@ -131,6 +131,7 @@ For those who want to run their own AI companion locally.
 - [Why People Form Emotional Bonds with AI](https://www.scientificamerican.com/article/ai-companions-emotional-bonds/) — Scientific American
 - [The Companion Economy](https://a16z.com/ai-companion-economy/) — a16z analysis of the market
 - [How AI Companions Use Memory](https://blog.langchain.dev/memory-for-ai-companions/) — Technical deep dive on memory architectures
+- [AIChatIndex 50-Turn Memory & Temporal Drift Benchmarks](https://aichatindex.com/benchmarks/models/) — Standardized 50-turn memory recall, 8K distractor stress tests, and AI slop evaluations across 11 companion platforms and open-weight LLM APIs
 
 ## Communities
 
