@@ -62,6 +62,7 @@ Platforms focused on creating, sharing, and chatting with diverse AI characters.
 | [EroPlay](https://eroplay.com) | Erotic RP focus, granular tag-based scenario/personality customization, free tier (inconsistent), premium tier (better long multi-turn) | Freemium | Web |
 | [Foreverse](https://foreverse.app) | AI novel reader with plot branching, spoiler-free chat with characters from your own books, SillyTavern card import (PNG/JSON/charx), lorebooks, group chat, companion mode with long-term memory | Free + optional credits (BYOK, 60+ providers) | Android |
 | [SillyTavern](https://sillytavern.app) | Self-hosted frontend, works with any LLM API, highly customizable | Free (self-hosted) | Web (local) |
+| [SillyTavern Online](https://sillytavern.us/) | Browser-hosted SillyTavern-style roleplay with curated character cards, worldbooks, Chat Bubbles mode, multilingual UI, optional Limited (18+) mode | Freemium | Web |
 | [Chub.ai](https://chub.ai) | Character card repository, works with SillyTavern/other frontends | Free / Premium | Web |
 | [Poe](https://poe.com) | Multi-model access, custom bot creation, character marketplace | Free / $20/mo | iOS, Android, Web |
 | [FlowGPT](https://flowgpt.com) | Prompt marketplace, roleplay characters, community sharing | Freemium | Web |
